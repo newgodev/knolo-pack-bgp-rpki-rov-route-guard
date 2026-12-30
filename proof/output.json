@@ -1,0 +1,167 @@
+{
+  "disclaimer": "A receipt is an integrity check; it does not prove an external claim is true.",
+  "pins": {
+    "packName": "knolo-pack-bgp-rpki-rov-route-guard",
+    "canonicalQuery": "bgp rpki rov route origin policy rule",
+    "partialQuery": "maxlength dualpeer",
+    "license": "Apache-2.0",
+    "allowPrivateUsed": false,
+    "disclaimer": "A receipt is an integrity check; it does not prove an external claim is true.",
+    "pack": "proof/bgp-rpki-rov-route-guard.knolo",
+    "policy": "proof/policy.json",
+    "exportReport": "proof/export-report.json",
+    "sha256": "5a8f58240cd0ebe6a621505b0755827f8e90122d0ff21570643277c667b56070",
+    "stateRoot": "sha256-56f8760d1f73763aaff5fc89fd18e8f91a24bea2fadf9aa9e222d7eb57667010",
+    "bytes": 8775,
+    "chunks": 5,
+    "findings": [],
+    "overrides": [],
+    "toolVersions": {
+      "@knolo/box": "0.1.4",
+      "@knolo/cli": "6.2.14",
+      "@knolo/core": "6.2.8",
+      "@knolo/mcp": "0.2.7"
+    }
+  },
+  "receipts": {
+    "full-policy": {
+      "bundleFile": "proof/full-policy.receipt.json",
+      "packFile": "proof/bgp-rpki-rov-route-guard.knolo",
+      "query": "bgp rpki rov route origin policy rule",
+      "limit": 8,
+      "retrievedRuleIds": [
+        "dual-peer-attestation-hold",
+        "maxlength-route-leak-guard",
+        "precedence-receipt-boundary",
+        "roa-staleness-incomplete-bgp",
+        "rpki-rov-origin-validation"
+      ],
+      "verify": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_c88d45fcc7f744318ca5db27",
+        "byteSha256": "5a8f58240cd0ebe6a621505b0755827f8e90122d0ff21570643277c667b56070",
+        "stateRoot": "sha256-56f8760d1f73763aaff5fc89fd18e8f91a24bea2fadf9aa9e222d7eb57667010",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cite": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-07fbad81702a89bc614d91464432d2184757de44666e5c2f1598a17ad9e3cfc2",
+        "pack": {
+          "byteSha256": "5a8f58240cd0ebe6a621505b0755827f8e90122d0ff21570643277c667b56070",
+          "stateRoot": "sha256-56f8760d1f73763aaff5fc89fd18e8f91a24bea2fadf9aa9e222d7eb57667010"
+        }
+      }
+    },
+    "partial-policy": {
+      "bundleFile": "proof/partial-policy.receipt.json",
+      "packFile": "proof/bgp-rpki-rov-route-guard.knolo",
+      "query": "maxlength dualpeer",
+      "limit": 2,
+      "retrievedRuleIds": [
+        "dual-peer-attestation-hold",
+        "maxlength-route-leak-guard"
+      ],
+      "verify": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_7de03c41eedc431a85aff693",
+        "byteSha256": "5a8f58240cd0ebe6a621505b0755827f8e90122d0ff21570643277c667b56070",
+        "stateRoot": "sha256-56f8760d1f73763aaff5fc89fd18e8f91a24bea2fadf9aa9e222d7eb57667010",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cite": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-813fa29883dbe70bea71432ea9548704ec2e4b675eadee62910f1baa25d846c4",
+        "pack": {
+          "byteSha256": "5a8f58240cd0ebe6a621505b0755827f8e90122d0ff21570643277c667b56070",
+          "stateRoot": "sha256-56f8760d1f73763aaff5fc89fd18e8f91a24bea2fadf9aa9e222d7eb57667010"
+        }
+      }
+    }
+  },
+  "oracle": {
+    "statesChecked": 3456,
+    "mismatches": 0,
+    "distinctVerdicts": 8
+  },
+  "partialReceiptAbstainProof": {
+    "receiptVerifyOk": true,
+    "retrievedRuleIds": [
+      "dual-peer-attestation-hold",
+      "maxlength-route-leak-guard"
+    ],
+    "missingRuleIds": [
+      "precedence-receipt-boundary",
+      "roa-staleness-incomplete-bgp",
+      "rpki-rov-origin-validation"
+    ],
+    "policyDecisionVerdict": "ABSTAIN_INCOMPLETE_POLICY"
+  },
+  "caseResults": [
+    {
+      "caseFile": "cases/accept-not-found-dual-peer.json",
+      "caseId": "accept-not-found-dual-peer",
+      "expectedVerdict": "ACCEPT_NOT_FOUND_WITH_DUAL_PEER",
+      "actualVerdict": "ACCEPT_NOT_FOUND_WITH_DUAL_PEER",
+      "receiptOk": true,
+      "findingsCount": 0
+    },
+    {
+      "caseFile": "cases/accept-rpki-valid-route.json",
+      "caseId": "accept-rpki-valid-route",
+      "expectedVerdict": "ACCEPT_RPKI_VALID_ROUTE",
+      "actualVerdict": "ACCEPT_RPKI_VALID_ROUTE",
+      "receiptOk": true,
+      "findingsCount": 0
+    },
+    {
+      "caseFile": "cases/hold-single-peer-not-found.json",
+      "caseId": "hold-single-peer-not-found",
+      "expectedVerdict": "HOLD_DUAL_PEER_ATTESTATION_REQUIRED",
+      "actualVerdict": "HOLD_DUAL_PEER_ATTESTATION_REQUIRED",
+      "receiptOk": true,
+      "findingsCount": 1
+    },
+    {
+      "caseFile": "cases/negative-incomplete-null-origin-asn.json",
+      "caseId": "negative-incomplete-null-origin-asn",
+      "expectedVerdict": "ABSTAIN_INCOMPLETE_BGP_UPDATE",
+      "actualVerdict": "ABSTAIN_INCOMPLETE_BGP_UPDATE",
+      "receiptOk": true,
+      "findingsCount": 1
+    },
+    {
+      "caseFile": "cases/negative-stale-roa-cache.json",
+      "caseId": "negative-stale-roa-cache",
+      "expectedVerdict": "ABSTAIN_STALE_RPKI_ROA_CACHE",
+      "actualVerdict": "ABSTAIN_STALE_RPKI_ROA_CACHE",
+      "receiptOk": true,
+      "findingsCount": 1
+    },
+    {
+      "caseFile": "cases/reject-max-length-leak.json",
+      "caseId": "reject-max-length-leak",
+      "expectedVerdict": "REJECT_MAX_LENGTH_LEAK",
+      "actualVerdict": "REJECT_MAX_LENGTH_LEAK",
+      "receiptOk": true,
+      "findingsCount": 1
+    },
+    {
+      "caseFile": "cases/reject-rpki-invalid-asn.json",
+      "caseId": "reject-rpki-invalid-asn",
+      "expectedVerdict": "REJECT_RPKI_INVALID_ASN",
+      "actualVerdict": "REJECT_RPKI_INVALID_ASN",
+      "receiptOk": true,
+      "findingsCount": 1
+    }
+  ]
+}

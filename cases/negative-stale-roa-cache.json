@@ -1,0 +1,14 @@
+{
+  "caseId": "negative-stale-roa-cache",
+  "expectedVerdict": "ABSTAIN_STALE_RPKI_ROA_CACHE",
+  "prefix": "198.51.100.0",
+  "originAsn": 64512,
+  "prefixLen": 24,
+  "roaCoveringFound": true,
+  "roaAsn": 64512,
+  "roaMaxLen": 24,
+  "roaCacheAgeMin": 60,
+  "asPathLeakDetected": false,
+  "distinctAttestingPeers": 3,
+  "irrRouteObjectVerified": true
+}

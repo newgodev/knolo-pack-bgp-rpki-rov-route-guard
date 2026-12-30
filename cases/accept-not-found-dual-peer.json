@@ -1,0 +1,14 @@
+{
+  "caseId": "accept-not-found-dual-peer",
+  "expectedVerdict": "ACCEPT_NOT_FOUND_WITH_DUAL_PEER",
+  "prefix": "203.0.113.0",
+  "originAsn": 64520,
+  "prefixLen": 24,
+  "roaCoveringFound": false,
+  "roaAsn": null,
+  "roaMaxLen": null,
+  "roaCacheAgeMin": 18,
+  "asPathLeakDetected": false,
+  "distinctAttestingPeers": 2,
+  "irrRouteObjectVerified": true
+}

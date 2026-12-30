@@ -1,0 +1,14 @@
+{
+  "caseId": "hold-single-peer-not-found",
+  "expectedVerdict": "HOLD_DUAL_PEER_ATTESTATION_REQUIRED",
+  "prefix": "203.0.113.0",
+  "originAsn": 64520,
+  "prefixLen": 24,
+  "roaCoveringFound": false,
+  "roaAsn": null,
+  "roaMaxLen": null,
+  "roaCacheAgeMin": 14,
+  "asPathLeakDetected": false,
+  "distinctAttestingPeers": 1,
+  "irrRouteObjectVerified": true
+}

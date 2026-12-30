@@ -1,0 +1,14 @@
+{
+  "caseId": "reject-rpki-invalid-asn",
+  "expectedVerdict": "REJECT_RPKI_INVALID_ASN",
+  "prefix": "198.51.100.0",
+  "originAsn": 64599,
+  "prefixLen": 24,
+  "roaCoveringFound": true,
+  "roaAsn": 64512,
+  "roaMaxLen": 24,
+  "roaCacheAgeMin": 10,
+  "asPathLeakDetected": false,
+  "distinctAttestingPeers": 4,
+  "irrRouteObjectVerified": true
+}

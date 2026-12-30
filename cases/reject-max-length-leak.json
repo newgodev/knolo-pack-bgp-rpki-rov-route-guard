@@ -1,0 +1,14 @@
+{
+  "caseId": "reject-max-length-leak",
+  "expectedVerdict": "REJECT_MAX_LENGTH_LEAK",
+  "prefix": "198.51.100.0",
+  "originAsn": 64512,
+  "prefixLen": 24,
+  "roaCoveringFound": true,
+  "roaAsn": 64512,
+  "roaMaxLen": 22,
+  "roaCacheAgeMin": 15,
+  "asPathLeakDetected": false,
+  "distinctAttestingPeers": 3,
+  "irrRouteObjectVerified": true
+}

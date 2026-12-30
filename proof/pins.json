@@ -1,0 +1,23 @@
+{
+  "packName": "knolo-pack-bgp-rpki-rov-route-guard",
+  "canonicalQuery": "bgp rpki rov route origin policy rule",
+  "partialQuery": "maxlength dualpeer",
+  "license": "Apache-2.0",
+  "allowPrivateUsed": false,
+  "disclaimer": "A receipt is an integrity check; it does not prove an external claim is true.",
+  "pack": "proof/bgp-rpki-rov-route-guard.knolo",
+  "policy": "proof/policy.json",
+  "exportReport": "proof/export-report.json",
+  "sha256": "5a8f58240cd0ebe6a621505b0755827f8e90122d0ff21570643277c667b56070",
+  "stateRoot": "sha256-56f8760d1f73763aaff5fc89fd18e8f91a24bea2fadf9aa9e222d7eb57667010",
+  "bytes": 8775,
+  "chunks": 5,
+  "findings": [],
+  "overrides": [],
+  "toolVersions": {
+    "@knolo/box": "0.1.4",
+    "@knolo/cli": "6.2.14",
+    "@knolo/core": "6.2.8",
+    "@knolo/mcp": "0.2.7"
+  }
+}

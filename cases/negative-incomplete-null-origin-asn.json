@@ -1,0 +1,14 @@
+{
+  "caseId": "negative-incomplete-null-origin-asn",
+  "expectedVerdict": "ABSTAIN_INCOMPLETE_BGP_UPDATE",
+  "prefix": "198.51.100.0",
+  "originAsn": null,
+  "prefixLen": 24,
+  "roaCoveringFound": true,
+  "roaAsn": 64512,
+  "roaMaxLen": 24,
+  "roaCacheAgeMin": 10,
+  "asPathLeakDetected": false,
+  "distinctAttestingPeers": 3,
+  "irrRouteObjectVerified": true
+}
